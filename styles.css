@@ -1,0 +1,104 @@
+/* Styles for Portfolio */
+.portfolio {
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr);
+    margin: 0;
+    font: 1rem/1.5 system-ui, sans-serif;
+    color: #070000;
+}
+
+nav, main {
+    padding: 1.25rem;
+    overflow-wrap: auto;
+}
+
+nav {
+    background: #27f0e6;
+    border-right: 5px solid #080303;
+}
+
+main {
+    background: #dae4f0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    font-weight: bold;
+    font-size: 1.3rem;
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #2321a1;
+}
+
+.project-description {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+.project-link {
+    font-weight: bold;
+    font-size: 1.3rem;
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #2321a1;
+}
+
+.divider-main {
+    border: 0;
+    height: 3px;
+    background: #045c6b;
+    margin: 2rem 0;
+}
+
+.certification-title {
+    font-size: 1.5rem;
+    color: #06974e;
+    margin-bottom: 1rem;
+}
+
+.certification-link {
+    font-weight: bold;
+    font-size: 0.95rem;
+    display: block;
+    color: #2321a1;
+}
+
+.project-video {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+}
+
+.project-image {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+}
+/* Tablet */
+@media (max-width: 894px) {
+    .portfolio {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav, main {
+        padding: 0.75rem;
+    }
+}

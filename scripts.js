@@ -1,0 +1,1 @@
+// JavaScript code for Week 2 Exit Ticket
